@@ -210,7 +210,7 @@ text
 
 
 
-         <img width="1136" height="1280" alt="WhatsApp Image 2026-12-15 at 12 24 04 PM (1)" src="https://github.com/user-attachments/assets/ac2d3120-935f-455f-9cfb-9734cc4ef9d8" />
+         <img width="1024" height="1536" alt="Product Catalogue Writer Flowchart" src="https://github.com/user-attachments/assets/6c5c7b2e-92c4-43c8-8124-1f2379e3a464" />
 
 
 
