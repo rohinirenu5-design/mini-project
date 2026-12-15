@@ -1,139 +1,354 @@
 # Product Catalogue Description Writer
 
-A Streamlit application that uses the Groq API to generate product titles, 60–90 word descriptions, and five search keywords from product attributes in a CSV file.
+## 1. Project Goal
 
-## Features
-- Upload and preview a product CSV using Pandas.
-- Validate required columns and identify missing attributes.
-- Choose Premium or Friendly tone.
-- Generate a title (maximum 70 characters), a 60–90 word description, and five keywords.
-- Calculate title character count and description word count using Python.
-- Display generated results and download them as CSV.
-- Keep the Groq API key outside source code.
+The Product Catalogue Description Writer is a Generative AI application that analyzes product attributes and automatically generates attractive, accurate product titles, descriptions, and search keywords for online stores.
 
-## Requirements
-- Python 3.10 or newer
-- Internet connection
-- Groq API key
+It helps online store owners save time and maintain consistent product descriptions in their preferred brand tone.
 
-## Windows setup (VS Code terminal / Command Prompt)
+*Users:* Online store owners, e-commerce sellers, and product catalogue managers.
 
-1. Extract the ZIP file.
-2. Open the extracted `Product_Catalogue_Description_Writer` folder in VS Code.
-3. Open Terminal > New Terminal.
-4. Create a virtual environment:
+*Input:* Product attributes CSV file.
 
-```bash
-py -m venv .venv
-```
+*Output:*
+- Product title (maximum 70 characters).
+- Product description (60–90 words).
+- Five search keywords for each product.
+- Premium and Friendly writing tones.
+- Before-and-after comparison table.
+- Downloadable CSV file.
 
-5. Activate it:
+### Mandatory Rules Checklist
 
-```bash
-.venv\Scripts\activate
-```
+- Accept CSV file uploads.
+- Validate all required columns.
+- Require at least 60 product records.
+- Preview uploaded product data using Pandas.
+- Identify products with missing key attributes.
+- Use Groq API for AI generation.
+- Generate titles within 70 characters.
+- Generate descriptions between 60 and 90 words.
+- Generate five search keywords per product.
+- Provide Premium and Friendly tones.
+- Calculate word and character counts using Python.
+- Download generated results as CSV.
+- Handle API errors and invalid AI responses.
+- Protect the API key using environment variables or Streamlit secrets.
 
-If PowerShell blocks activation, run this once in that terminal:
+## 2. Dataset
 
-```powershell
-Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-```
+*File name:* products.csv
 
-Then activate again:
+*Minimum rows:* 60
 
-```powershell
-.\.venv\Scripts\Activate.ps1
-```
+*Dataset source:* Synthetic data or public datasets such as Kaggle.
 
-6. Install packages:
 
-```bash
-python -m pip install --upgrade pip
-pip install -r requirements.txt
-```
 
-7. Create a `.env` file by copying `.env.example`. Add your own Groq key:
 
-```env
-GROQ_API_KEY=put_your_groq_api_key_here
-GROQ_MODEL=llama-3.3-70b-versatile
-```
 
-Do not include quotation marks around the key. Do not upload `.env` to GitHub.
 
-8. Run the application:
 
-```bash
-streamlit run app.py
-```
 
-The app should open in your browser. If it does not, open the local URL shown in the terminal (usually `http://localhost:8501`).
 
-## macOS / Linux commands
 
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install --upgrade pip
-pip install -r requirements.txt
-cp .env.example .env
-```
 
-Edit `.env` and add your Groq API key, then run:
 
-```bash
-streamlit run app.py
-```
 
-## CSV format
 
-The CSV must contain these exact columns:
 
-`product_id, category, brand, material, color, size, price, features`
 
-The assignment asks for at least 60 rows. A 60-row sample dataset is included in `data/products.csv`.
 
-## How to use
-1. Start the app.
-2. Upload `data/products.csv`, or select **Load sample dataset**.
-3. Select Premium or Friendly tone in the sidebar.
-4. Check the preview and missing-attribute report.
-5. Click **Generate descriptions for all products**.
-6. Review the results and download the output CSV.
 
-## Important notes
-- The app sends only one product row at a time to the Groq API, not the entire CSV.
-- Pandas/Python perform counts and validation; the language model does not calculate totals.
-- The app checks title and description lengths, exactly five keywords, and unexpected numbers. These checks do not guarantee every sentence is factually correct. Manually review generated descriptions before publishing.
-- Rows with missing key attributes are skipped.
-- API calls require internet access and may be subject to Groq rate limits or usage limits.
-- The model name is configurable through `GROQ_MODEL` in `.env`; confirm that the selected model is available to your Groq account.
 
-## Project structure
 
-```text
-Product_Catalogue_Description_Writer/
-├── app.py
-├── requirements.txt
-├── .env.example
-├── .gitignore
-├── README.md
-├── data/
-│   └── products.csv
-├── prompts/
-│   └── product_description_prompt.txt
-├── docs/
-│   └── architecture_diagram.txt
-└── test-log.md
-```
 
-## Deployment
-For Streamlit Community Cloud:
-1. Push the project to GitHub without `.env`.
-2. Create a Streamlit Community Cloud app and select `app.py`.
-3. Add `GROQ_API_KEY` under the app's Secrets settings.
-4. Optionally add `GROQ_MODEL`.
-5. Deploy and test with the included CSV.
+
+
+
+
+https://github.com/user-attachments/assets/9a91daa6-585f-4c1b-8e4a-74fbf3ee459b
+
+
+
+
+
+
+
+
+
+### Dataset Columns
+
+| Column | Description |
+|---|---|
+| product_id | Unique product ID |
+| category | Product category |
+| brand | Brand name |
+| material | Product material |
+| color | Product colour |
+| size | Product size or dimensions |
+| price | Product price in INR |
+| features | Product features separated by semicolons |
+
+## 3. Step-by-Step Data Flow
+
+1. The user uploads the product CSV file.
+2. Streamlit displays the uploaded dataset.
+3. Pandas validates the required columns.
+4. Pandas checks missing product attributes.
+5. The user selects the preferred writing tone (Premium or Friendly).
+6. Python selects the required product information.
+7. The selected product attributes are sent to the Groq API.
+8. Groq AI generates a product title, description, and five search keywords.
+9. Python validates the generated title and description lengths.
+10. Python checks whether the generated content contains unsupported product attributes.
+11. Pandas calculates character counts and word counts.
+12. Streamlit displays the generated results.
+13. The user downloads the final product catalogue as a CSV file.
+
+## 4. Components and Tools
+
+| Component | Tool | Purpose |
+|---|---|---|
+| Frontend | Streamlit | User interface |
+| Programming | Python | Application development |
+| Data Processing | Pandas | CSV handling and calculations |
+| Generative AI | Groq API | Product content generation |
+| Dataset | CSV | Store product attributes |
+| Environment | Python-dotenv | Secure API key management |
+| Deployment | Streamlit Community Cloud | Online application hosting |
+| Version Control | GitHub | Project storage and management |
+
+## 5. AI vs Python Responsibilities
+
+### Python / Pandas
+
+- Validate uploaded CSV files.
+- Check required columns.
+- Identify missing product attributes.
+- Calculate word counts.
+- Calculate character counts.
+- Validate title length.
+- Validate description length.
+- Filter and process product records.
+- Export generated results to CSV.
+
+### Groq AI
+
+- Generate attractive product titles.
+- Write product descriptions.
+- Generate five search keywords.
+- Maintain the selected writing tone.
+- Create consistent product catalogue content.
+
+*Important:* All calculations and validations are performed using Python. Groq AI is used only for generating product content.
+
+## 6. System Architecture Diagram
+
+The architecture explains how the user, Streamlit application, Python processing, Groq API, Pandas, and CSV dataset interact with each other.
+
+text
+             USER / STORE OWNER
+                     |
+                     v
+             STREAMLIT FRONTEND
+                     |
+                     v
+              CSV FILE UPLOAD
+                     |
+                     v
+              PANDAS PROCESSING
+                     |
+          +----------+----------+
+          |                     |
+          v                     v
+     DATA VALIDATION       MISSING DATA
+          |                     |
+          +----------+----------+
+                     |
+                     v
+             TONE SELECTION
+           (Premium / Friendly)
+                     |
+                     v
+             PYTHON PROCESSING
+                     |
+                     v
+                GROQ API
+              (Generative AI)
+                     |
+                     v
+          PRODUCT CONTENT GENERATION
+                     |
+          +----------+----------+
+          |          |          |
+          v          v          v
+        TITLE   DESCRIPTION  KEYWORDS
+          |          |          |
+          +----------+----------+
+                     |
+                     v
+           PYTHON VALIDATION
+                     |
+                     v
+          WORD AND CHARACTER COUNTS
+                     |
+                     v
+             STREAMLIT RESULTS
+                     |
+                     v
+          GENERATED CSV DOWNLOAD
+
+
+
+
+
+
+
+
+
+
+
+
+          <img width="1136" height="1280" alt="WhatsApp Image 2026-12-15 at 12 24 04 PM" src="https://github.com/user-attachments/assets/1dc5377f-6a39-4a7d-87b3-bec4a329dbbd" />
+
+
+
+## 7. AI Workflow and Prompt
+
+The application uses the Groq API to generate product catalogue content from the uploaded product attributes.
+
+### Prompt
+
+"You are an expert e-commerce product description writer.
+
+Generate an attractive product title, product description, and five search keywords using only the product attributes provided.
+
+Rules:
+1. The product title must not exceed 70 characters.
+2. The description must contain 60–90 words.
+3. Generate exactly five search keywords.
+4. Do not invent product specifications.
+5. Do not include attributes that are not present in the input.
+6. Maintain the selected writing tone.
+7. Return the output in a structured format."
+
+### Available Writing Tones
+
+*Premium Tone:*
+
+Creates professional, elegant, and sophisticated product descriptions.
+
+*Friendly Tone:*
+
+Creates simple, attractive, and customer-friendly product descriptions.
+
+## 8. Testing and Improvement
+
+The application is tested using at least 10 different product inputs.
+
+### Test Cases
+
+1. Normal product with all attributes.
+2. Product with missing brand.
+3. Product with missing material.
+4. Product with missing colour.
+5. Product with only two attributes.
+6. Product with a very long brand name.
+7. Product with multiple features.
+8. Product with an invalid CSV file.
+9. Empty CSV file.
+10. Product with special characters.
+
+### Testing Requirements
+
+- Record Pass or Fail in test-log.md.
+- Check title character limits.
+- Check description word limits.
+- Verify five search keywords.
+- Review at least 10 generated descriptions manually.
+- Make one prompt improvement and test again.
+- Handle invalid AI responses and API errors.
+
+## 9. Responsible AI
+
+- Generate descriptions using only the provided product attributes.
+- Avoid false or unverifiable product claims.
+- Do not generate unsupported specifications.
+- Verify AI-generated content before publishing.
+- Do not upload personal or confidential information.
+- Keep the Groq API key secure.
+- Review generated descriptions manually.
+
+## 10. Project Folder Structure
+
+text
+Product-Catalogue-Description-Writer/
+|
+|-- app.py
+|-- requirements.txt
+|-- README.md
+|-- .env.example
+|-- .gitignore
+|
+|-- data/
+|   |-- products.csv
+|
+|-- prompts/
+|   |-- product_description_prompt.txt
+|
+|-- docs/
+|   |-- architecture_diagram.png
+|
+|-- test-log.md
+
+
+## 11. Deployment
+
+The application is deployed using Streamlit Community Cloud.
+
+Deployment Steps:
+
+1. Create a GitHub repository.
+2. Upload all project files.
+3. Add the required dependencies in requirements.txt.
+4. Connect the GitHub repository to Streamlit Community Cloud.
+5. Add GROQ_API_KEY in Streamlit App Secrets.
+6. Deploy the application.
+7. Test the application using the sample CSV file.
+8. Share the live application link.
+
+*Security:* Never upload the actual API key to GitHub.
+
+## 12. Expected Results
+
+The Product Catalogue Description Writer successfully converts product attribute data into attractive and consistent product catalogue content.
+
+The application provides:
+
+- Automatic product title generation.
+- AI-powered product descriptions.
+- Five search keywords per product.
+- Premium and Friendly writing styles.
+- Product data validation.
+- Word and character count analysis.
+- CSV download functionality.
+
+## 13. Conclusion
+
+The Product Catalogue Description Writer is a Generative AI-based application designed to simplify product content creation for online stores.
+
+By combining Python, Pandas, Streamlit, and the Groq API, the application generates accurate and consistent product descriptions from structured product data.
+
+This project reduces manual writing effort, saves time, and improves the quality of online product catalogues.
+
+## 14. References
+
+1. Streamlit Documentation – https://docs.streamlit.io/
+2. Groq API Documentation – https://console.groq.com/docs
+3. Pandas Documentation – https://pandas.pydata.org/docs/
+4. Python Documentation – https://docs.python.org/3/
+5. GitHub Documentation – https://docs.github.com/
 
 ## Responsible AI
 Do not claim certifications, guarantees, medical benefits, origin, or product specifications unless those attributes are explicitly provided. Review generated content manually. Do not upload personal or confidential data.
