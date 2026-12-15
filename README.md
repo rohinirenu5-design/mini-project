@@ -133,6 +133,21 @@ https://github.com/user-attachments/assets/9a91daa6-585f-4c1b-8e4a-74fbf3ee459b
 - Filter and process product records.
 - Export generated results to CSV.
 
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="1024" height="1536" alt="Product Catalogue Architecture Flowchart (2)" src="https://github.com/user-attachments/assets/27bdf477-6102-4b75-8a64-8a0173acdd21" />
+
+
 ### Groq AI
 
 - Generate attractive product titles.
@@ -198,21 +213,6 @@ text
                      |
                      v
           GENERATED CSV DOWNLOAD
-
-
-
-
-
-
-
-
-
-
-
-
-       <img width="1024" height="1536" alt="Product Catalogue Writer Workflow" src="https://github.com/user-attachments/assets/7ca5bd0b-9769-49ab-b75d-b490d1f536fd" />
-
-
 
 
 
