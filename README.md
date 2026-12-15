@@ -162,7 +162,6 @@ https://github.com/user-attachments/assets/9a91daa6-585f-4c1b-8e4a-74fbf3ee459b
 
 The architecture explains how the user, Streamlit application, Python processing, Groq API, Pandas, and CSV dataset interact with each other.
 
-text
              USER / STORE OWNER
                      |
                      v
