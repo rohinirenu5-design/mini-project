@@ -210,7 +210,8 @@ text
 
 
 
-         <img width="1024" height="1536" alt="Product Catalogue Architecture Flowchart (1)" src="https://github.com/user-attachments/assets/d1e4986c-eecf-428b-8db9-3c9a123acaba" />
+         <img width="1024" height="1536" alt="Product Catalogue Architecture Flowchart (1)" src="https://github.com/user-attachments/assets/d035d410-83ee-42b6-ae2d-2b8463bb8818" />
+
 
 
 
