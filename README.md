@@ -7,7 +7,7 @@ Course: Bachelor of Engineering – Information technology -b.tech IT
 Batch: 2024–2028
 Domain: Generative AI
 
-I am a Computer Science and Engineering student interested in Generative AI, Python programming, and building useful applications using AI technologies.
+I am a Information technology -b.tech IT student interested in Generative AI, Python programming, and building useful applications using AI technologies.
 
 Skills Learned
 
