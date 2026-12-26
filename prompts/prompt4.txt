@@ -1,0 +1,51 @@
+Prompt 4: Premium and Friendly Tone
+
+Objective
+
+To generate product descriptions in two different writing tones.
+
+Input
+
+* Category: T-shirt
+* Brand: Nike
+* Material: Cotton
+* Color: Black
+* Size: Medium
+* Features: Comfortable, Breathable
+
+Initial Prompt
+
+Write a product description in a good tone.
+
+Improved Prompt
+
+You are an e-commerce content writer.
+
+Generate a product description using the provided product attributes.
+
+Follow the selected tone:
+
+Premium Tone:
+
+* Use professional and elegant language.
+* Keep the description attractive and clear.
+
+Friendly Tone:
+
+* Use simple, conversational language.
+* Make the description easy to understand.
+
+Rules:
+
+1. Use only the given attributes.
+2. Keep the description between 60 and 90 words.
+3. Do not invent product information.
+4. Return the selected tone’s description only.
+
+Expected Output
+
+A product description written in the selected Premium or Friendly tone using the available attributes.
+
+Evaluation Score
+
+Score: [Fill after actual testing]
