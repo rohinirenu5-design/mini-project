@@ -1,0 +1,43 @@
+##Prompt 3: Search Keywords Generation
+
+Objective
+
+To generate five useful search keywords for a product.
+
+Input
+
+* Category: T-shirt
+* Brand: Nike
+* Material: Cotton
+* Color: Black
+* Size: Medium
+
+Initial Prompt
+
+Generate keywords for this product.
+
+Improved Prompt
+
+You are an e-commerce SEO keyword generator.
+
+Generate exactly five relevant search keywords using only the available product attributes.
+
+Rules:
+
+1. Generate exactly five keywords.
+2. Keep keywords short and relevant.
+3. Include brand, category, color, or material when useful.
+4. Do not add unsupported product details.
+5. Return keywords as a numbered list.
+
+Expected Output
+
+1. Nike T-shirt
+2. Black T-shirt
+3. Cotton T-shirt
+4. Medium T-shirt
+5. Nike Black Cotton T-shirt
+
+Evaluation Score
+
+Score: [Fill after actual testing]
