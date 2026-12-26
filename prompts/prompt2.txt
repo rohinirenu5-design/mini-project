@@ -1,0 +1,41 @@
+##Prompt 2: Product Description Generation
+
+Objective
+
+To generate a detailed and attractive product description.
+
+Input
+
+* Category: T-shirt
+* Brand: Nike
+* Material: Cotton
+* Color: Black
+* Size: Medium
+* Price: 999
+* Features: Comfortable, Breathable
+
+Initial Prompt
+
+Write a description for this product.
+
+Improved Prompt
+
+You are a professional e-commerce product description writer.
+
+Write a product description using only the given attributes.
+
+Rules:
+
+1. Description must contain 60–90 words.
+2. Use simple and attractive English.
+3. Include available product details naturally.
+4. Do not invent specifications or benefits.
+5. Return only the description.
+
+Expected Output
+
+A 60–90 word description mentioning the available Nike brand, black color, cotton material, medium size, price, and provided features.
+
+Evaluation Score
+
+Score: [Fill after actual testing]
