@@ -1,6 +1,6 @@
 # Product Catalogue Description Writer
 
-about me
+ABOUT ME
 
 Name: vinothini.v
 Course: Bachelor of Engineering – Information technology -b.tech IT
