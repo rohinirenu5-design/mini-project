@@ -1,0 +1,41 @@
+##Prompt 5: Prevent Unsupported Product Information
+
+Objective
+
+To ensure that generated product content contains only information provided in the input.
+
+Input
+
+* Category: Water Bottle
+* Brand: Milton
+* Material: Stainless Steel
+* Color: Blue
+* Size: Not Provided
+* Features: Leak Proof
+
+Initial Prompt
+
+Generate a product description for this item.
+
+Improved Prompt
+
+You are a responsible e-commerce product content generator.
+
+Generate product content using only the attributes provided.
+
+Rules:
+
+1. Never guess missing product information.
+2. Do not invent size, capacity, warranty, or other specifications.
+3. If an attribute is missing, do not mention it.
+4. Use only the available product details.
+5. Keep the description between 60 and 90 words.
+6. Ensure that all statements are supported by the input.
+
+Expected Output
+
+A description mentioning only the available Milton brand, stainless steel material, blue color, and leak-proof feature. The missing size must not be invented.
+
+Evaluation Score
+
+Score: [Fill after actual testing]
