@@ -1,7 +1,6 @@
 # Product Catalogue Description Writer
 
-
-##about me
+about me
 
 Name: vinothini.v
 Course: Bachelor of Engineering – Information technology -b.tech IT
@@ -10,7 +9,7 @@ Domain: Generative AI
 
 I am a Computer Science and Engineering student interested in Generative AI, Python programming, and building useful applications using AI technologies.
 
-##Skills Learned
+Skills Learned
 
 * Python Programming
 * Generative AI
