@@ -1,5 +1,27 @@
 # Product Catalogue Description Writer
 
+
+##about me
+
+Name: vinothini.v
+Course: Bachelor of Engineering – Information technology -b.tech IT
+Batch: 2024–2028
+Domain: Generative AI
+
+I am a Computer Science and Engineering student interested in Generative AI, Python programming, and building useful applications using AI technologies.
+
+##Skills Learned
+
+* Python Programming
+* Generative AI
+* Prompt Engineering
+* AI-assisted Coding
+* Streamlit
+* Pandas
+* Groq API Integration
+* Data Processing
+* GitHub
+
 ## 1. Project Goal
 
 The Product Catalogue Description Writer is a Generative AI application that analyzes product attributes and automatically generates attractive, accurate product titles, descriptions, and search keywords for online stores.
