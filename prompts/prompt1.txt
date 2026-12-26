@@ -1,0 +1,39 @@
+##Prompt 1: Product Title Generation
+
+Objective
+
+To generate an attractive product title using the given product details.
+
+Input
+
+* Category: T-shirt
+* Brand: Nike
+* Material: Cotton
+* Color: Black
+* Size: Medium
+* Features: Comfortable, Breathable
+
+Initial Prompt
+
+Generate a product title for this product.
+
+Improved Prompt
+
+You are an e-commerce product title generator.
+
+Generate one clear and attractive product title using only the given product attributes.
+
+Rules:
+
+1. The title must not exceed 70 characters.
+2. Include the brand, category, and important attributes when available.
+3. Do not add any information that is not provided.
+4. Return only the product title.
+
+Expected Output
+
+Nike Black Cotton T-shirt – Comfortable Fit
+
+Evaluation Score
+
+Score: [Fill after actual testing]
